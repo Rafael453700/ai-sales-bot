@@ -1,0 +1,27 @@
+.env
+__pycache__/
+*.pyc
+*.log
+venv/
+.venv/
+chroma_db/
+*.db
+~$*
+.DS_Store
+
+# Клиентские документы, КП, прайсы и демо-материалы — не публикуем
+*.docx
+*.pdf
+*.xlsx
+*.mp4
+*.png
+*.csv
+company_info.json
+kp_counter.txt
+Текстовый документ.txt
+pdf_files/
+Бот отдел продаж/
+evals/results/
+evals/log*.txt
+evals/answers_raw.txt
+evals/ground_truth_raw.txt
